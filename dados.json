@@ -138,5 +138,15 @@
         "Distância": 80.0,
         "Local Macro": "Nenhum",
         "Motivo": "Retornou do trajeto para automotiva "
+    },
+    {
+        "Data": "27/11/2026",
+        "Data de Registro": "28/11/2026",
+        "Nome": "Diego Henrique de campos",
+        "BTF": 2,
+        "Frota": 110003,
+        "Distância": 55.0,
+        "Local Macro": "Nenhum",
+        "Motivo": "Deslocamento concessionária AOKI"
     }
 ]
